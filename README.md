@@ -1,3 +1,4 @@
 # apanacollagedemo
-this is my first repository
-author - Sonoya Gour
+this is my first repository.
+<br>
+author - Soniya Gour
